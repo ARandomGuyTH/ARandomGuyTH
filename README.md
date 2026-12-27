@@ -1,5 +1,5 @@
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢠⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀    I’m currently working on Personal Website <br />
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣿⡄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀    If you're interested in talking or collaborating message me on LinkedIn <br />
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣿⡄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀    message me on LinkedIn <br />
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣸⣿⣇⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀ <br />
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢱⣿⣿⡀⠀⠀⠀⠀⣀⣶⣶⡿⠋ <br />
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠠⠀⣽⣿⣿⣧⣤⣶⣿⣿⣿⣿⠟⠁⠀ <br />
