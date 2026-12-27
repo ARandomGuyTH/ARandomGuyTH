@@ -1,6 +1,17 @@
-- 🔭 I’m currently working on Personal Website
-- 🌱 I’m currently learning: Further Linear Algebra and Probability 
-- 👯 I’m looking to collaborate on any cool project
-- 💬 Ask me about: Maths
-- 📫 How to reach me: LinkedIn
-- 😄 Pronouns: he/him or any
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢠⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀    I’m currently working on Personal Website
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣿⡄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀    If you're interested in talking or collaborating message me on LinkedIn
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣸⣿⣇⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢱⣿⣿⡀⠀⠀⠀⠀⣀⣶⣶⡿⠋
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠠⠀⣽⣿⣿⣧⣤⣶⣿⣿⣿⣿⠟⠁⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣠⣆⣴⣿⣿⣿⣿⣿⣿⠝⣯⣿⠋⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⣀⠠⠄⠚⠛⠁⠈⣏⣿⣿⣿⣟⣿⣿⣿⡿⠁⠀⠀⠀⠀
+⠀⠤⠶⠶⢷⡶⡾⣿⣿⣾⣿⡀⡄⣠⢸⣿⣿⣿⣾⣿⡟⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⣸⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠂⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⢀⣾⣿⣿⣿⡿⢻⣿⠟⠛⠻⣿⣿⣿⣇⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠠⣾⣿⣿⡿⠂⠙⠋⠀⠀⠀⠀⠈⠿⣿⣯⡄⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⣰⣾⣿⣿⢋⠀⠉⠀⠀⠀⠀⠀⠀⠀⠀⠈⢻⣷⠀⠀⠀⠀⠀
+⠀⠀⠀⣴⣿⣿⣿⠟⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠀⠀⠀⠀⠀
+⠀⠀⣾⣿⣽⠋⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⢀⣼⡿⠋⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠚⠉⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
